@@ -81,3 +81,10 @@ touch A
 trash: 'A'
     -> '/.../.trash-data/2013/10-October/18-Friday/A-v3fxy9' ... ok
 ```
+
+# Warnings
+`trash.py` script can produce warning if source and destination devices is differ.
+In this case move operation may be slow, because move is combination of copy and remove: 
+```
+Warning: '.../some.file' (in <XXX> partition) not in HOME partition (/dev/disk0s2), operation may be slow
+```
