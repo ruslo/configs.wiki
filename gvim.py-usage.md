@@ -1,4 +1,4 @@
-# Starting gvim windows from cygwin
+# Starting windows version of gvim from cygwin
 * Check program files path on cygwin:
 ```bash
 > echo ${PROGRAMFILES}
