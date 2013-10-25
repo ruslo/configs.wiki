@@ -10,7 +10,7 @@ C:\Program Files (x86)
 /cygdrive/c/Windows/system32/cmd
 ```
 * Install native windows gvim version from http://www.vim.org/ to `${PROGRAMFILES}\Vim`. In this example: `C:\Program Files (x86)\Vim`.
-* Note that windows gvim use `%HOME%\_vimrc` (and `%HOME%\_vsvimrc` for [vsvim](http://visualstudiogallery.msdn.microsoft.com/59ca71b3-a4a3-46ca-8fe1-0e90e3f79329)). Update this variable in `Control Panel -> System -> Advanced system settings -> Environment Variables...` to use cygwin configs.
+* Note that windows gvim use `%HOME%\_vimrc` (and `%HOME%\_vsvimrc` for [vsvim](http://visualstudiogallery.msdn.microsoft.com/59ca71b3-a4a3-46ca-8fe1-0e90e3f79329)). Update `HOME` variable in `Control Panel -> System -> Advanced system settings -> Environment Variables...` to use cygwin configs.
 * Try it:
 ```bash
 > echo "aaa" > a.txt
