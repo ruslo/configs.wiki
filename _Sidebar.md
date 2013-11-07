@@ -1,4 +1,4 @@
-**Configs**
+**Scripts**
 
 * [trash.py](https://github.com/ruslo/configs/wiki/trash.py-usage)
 * [unpack.py](https://github.com/ruslo/configs/wiki/unpack.py-usage)
