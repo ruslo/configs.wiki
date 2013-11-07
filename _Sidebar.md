@@ -1,6 +1,9 @@
 **Scripts**
 
 * [trash.py](https://github.com/ruslo/configs/wiki/trash.py-usage)
+ * [usage](https://github.com/ruslo/configs/wiki/trash.py-usage#usage)
+ * [motivations](https://github.com/ruslo/configs/wiki/trash.py-usage#motivations)
+ * [warnings](https://github.com/ruslo/configs/wiki/trash.py-usage#warnings)
 * [unpack.py](https://github.com/ruslo/configs/wiki/unpack.py-usage)
 * [gvim.py](https://github.com/ruslo/configs/wiki/gvim.py-usage)
 * [open.py](https://github.com/ruslo/configs/wiki/open.py-usage)
