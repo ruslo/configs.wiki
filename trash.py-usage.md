@@ -81,6 +81,10 @@ touch A
 trash: 'A'
     -> '/.../.trash-data/2013/10-October/18-Friday/A-v3fxy9' ... ok
 ```
+* 4Fun
+ * nice [rm]
+(https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/commit/a047be85247755cdbe0acce6f1dafc8beb84f2ac)
+usage example
 
 # Warnings
 `trash.py` script can produce warning if source and destination devices is differ.
