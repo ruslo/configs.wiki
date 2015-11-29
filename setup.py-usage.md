@@ -1,17 +1,11 @@
 ### ZSH
 
-#### Ubuntu Linux
-
 ```bash
-[gitenv]> sudo apt-get -y install zsh
-[gitenv]> git submodule update --init ./oh-my-zsh # init submodule
+[gitenv]> git submodule update --init ./oh-my-zsh ./configs # init submodules
 [gitenv]> (cd oh-my-zsh/ && git checkout master && git pull) # update to latest version
-[gitenv]> chsh --shell /bin/zsh
-# Logout/login now!
-```
-
-#### OS X
-
-```bash
+[gitenv]> (cd configs/ && git checkout master && git pull) # update to latest version
+[gitenv]> ./configs/setup.py --gitenv-root "`pwd`"
 [gitenv]> chsh -s /bin/zsh
+# Logout/login now!
+# Just openning new console may not be enough
 ```
