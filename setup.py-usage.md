@@ -9,3 +9,9 @@
 [gitenv]> chsh --shell /bin/zsh
 # Logout/login now!
 ```
+
+#### OS X
+
+```bash
+[gitenv]> chsh -s /bin/zsh
+```
