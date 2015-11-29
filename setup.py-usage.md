@@ -6,6 +6,9 @@
 > sudo apt-get -y install zsh
 ```
 
+#### Cygwin
+* http://superuser.com/a/919879/252568
+
 ### ZSH config
 
 ```bash
