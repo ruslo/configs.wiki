@@ -16,4 +16,6 @@
 [gitenv]> chsh -s /bin/zsh
 # Logout/login now!
 # Just openning new console may not be enough
+[gitenv]> echo $SHELL
+/bin/zsh
 ```
