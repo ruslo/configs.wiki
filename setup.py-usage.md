@@ -1,5 +1,13 @@
 ### ZSH
 
+#### Ubuntu Linux
+
+```bash
+> sudo apt-get -y install zsh
+```
+
+### ZSH config
+
 ```bash
 [gitenv]> git submodule update --init ./oh-my-zsh ./configs # init submodules
 [gitenv]> (cd oh-my-zsh/ && git checkout master && git pull) # update to latest version
